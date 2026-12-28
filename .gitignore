@@ -1,0 +1,10 @@
+bin/
+out/
+lib/*.jar
+src/*[Jj][Dd][Kk]*/
+output/
+log.txt
+patients.txt
+appointments_report.txt
+invoice_*.txt
+.clinic-system.properties
